@@ -1,2 +1,2 @@
-# Khizar-s-Wedding-Invitation
+# Wedding-Invitation
 Khizar's Wedding Invitation
